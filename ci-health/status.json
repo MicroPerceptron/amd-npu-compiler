@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-03T12:59:53+00:00",
+ "generated_at": "2026-12-03T18:56:00+00:00",
  "repo": "MicroPerceptron/amd-npu-compiler",
  "window_days": 14,
  "critical": [
@@ -2524,13 +2524,25 @@
    "why": "early warning that upstream LLVM broke the build",
    "runs": [
     {
+     "id": 47145601990,
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/47145601990",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-03T16:01:26Z",
+     "run_started_at": "2026-12-03T16:01:26Z",
+     "updated_at": "2026-12-03T18:31:53Z",
+     "head_sha": "159b7f7ad4a03128a2c20337dd77164522077843",
+     "title": "MLIR Distro",
+     "attempt": 1
+    },
+    {
      "id": 47101621698,
      "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/47101621698",
-     "status": "in_progress",
-     "conclusion": null,
+     "status": "completed",
+     "conclusion": "success",
      "created_at": "2026-12-03T12:02:01Z",
      "run_started_at": "2026-12-03T12:02:01Z",
-     "updated_at": "2026-12-03T12:02:14Z",
+     "updated_at": "2026-12-03T13:10:13Z",
      "head_sha": "159b7f7ad4a03128a2c20337dd77164522077843",
      "title": "MLIR Distro",
      "attempt": 1
@@ -2651,18 +2663,6 @@
      "created_at": "2026-12-01T20:01:37Z",
      "run_started_at": "2026-12-01T20:01:37Z",
      "updated_at": "2026-12-01T22:39:52Z",
-     "head_sha": "159b7f7ad4a03128a2c20337dd77164522077843",
-     "title": "MLIR Distro",
-     "attempt": 1
-    },
-    {
-     "id": 46686133182,
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/46686133182",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-01T16:01:23Z",
-     "run_started_at": "2026-12-01T16:01:23Z",
-     "updated_at": "2026-12-01T17:38:06Z",
      "head_sha": "159b7f7ad4a03128a2c20337dd77164522077843",
      "title": "MLIR Distro",
      "attempt": 1
