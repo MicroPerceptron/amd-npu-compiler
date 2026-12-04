@@ -425,6 +425,13 @@
     "open": 0
    },
    "critical": {
+    "buildAndTestRyzenAI.yml": {
+     "main": 0.0,
+     "pull_requests": null,
+     "flaky": null,
+     "minutes_median": null,
+     "queued_median": 0.0
+    },
     "buildAndTestRyzenAIWindows.yml": {
      "main": 0.0,
      "pull_requests": null,
