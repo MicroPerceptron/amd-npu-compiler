@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "target": "allocator",
- "id": "48464331881",
- "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/48464331881",
- "date": "2026-12-10T03:26:09+00:00",
+ "id": "48705771611",
+ "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/48705771611",
+ "date": "2026-12-11T03:26:15+00:00",
  "commit": {
   "id": "159b7f7ad4a03128a2c20337dd77164522077843",
   "url": "https://github.com/Xilinx/mlir-aie/commit/159b7f7ad4a03128a2c20337dd77164522077843",
@@ -47,7 +47,7 @@
     "unit": "fraction"
    },
    "wall_s": {
-    "value": 227.5,
+    "value": 148.2,
     "unit": "s"
    }
   }
@@ -102,7 +102,7 @@
   {
    "name": "stress",
    "ok": true,
-   "detail": "300/300 placed in 0.1s (max 30s)"
+   "detail": "300/300 placed in 0.0s (max 30s)"
   }
  ]
 }
