@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "target": "allocator",
- "id": "50720622668",
- "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/50720622668",
- "date": "2026-12-21T03:21:43+00:00",
+ "id": "50961989990",
+ "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/50961989990",
+ "date": "2026-12-22T03:19:13+00:00",
  "commit": {
   "id": "159b7f7ad4a03128a2c20337dd77164522077843",
   "url": "https://github.com/Xilinx/mlir-aie/commit/159b7f7ad4a03128a2c20337dd77164522077843",
@@ -47,7 +47,7 @@
     "unit": "fraction"
    },
    "wall_s": {
-    "value": 145.3,
+    "value": 146.6,
     "unit": "s"
    }
   }
