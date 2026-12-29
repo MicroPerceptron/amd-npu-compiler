@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-29T01:04:40+00:00",
+ "generated_at": "2026-12-29T06:50:59+00:00",
  "repo": "MicroPerceptron/amd-npu-compiler",
  "window_days": 14,
  "critical": [
@@ -1585,6 +1585,18 @@
    "why": "the Kernels section's numbers; a leg that found no runner publishes nothing",
    "runs": [
     {
+     "id": 52463149773,
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52463149773",
+     "status": "in_progress",
+     "conclusion": null,
+     "created_at": "2026-12-29T06:17:44Z",
+     "run_started_at": "2026-12-29T06:17:44Z",
+     "updated_at": "2026-12-29T06:17:51Z",
+     "head_sha": "159b7f7ad4a03128a2c20337dd77164522077843",
+     "title": "Nightly Kernel Checks on Ryzen AI",
+     "attempt": 1
+    },
+    {
      "id": 52239148420,
      "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52239148420",
      "status": "pending",
@@ -1715,48 +1727,17 @@
      "head_sha": "159b7f7ad4a03128a2c20337dd77164522077843",
      "title": "Nightly Kernel Checks on Ryzen AI",
      "attempt": 1
-    },
-    {
-     "id": 49990580370,
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/49990580370",
-     "status": "pending",
-     "conclusion": null,
-     "created_at": "2026-12-17T06:16:43Z",
-     "run_started_at": "2026-12-17T06:16:43Z",
-     "updated_at": "2026-12-17T10:17:32Z",
-     "head_sha": "159b7f7ad4a03128a2c20337dd77164522077843",
-     "title": "Nightly Kernel Checks on Ryzen AI",
-     "attempt": 1
     }
    ],
    "jobs": [
     {
      "name": "runners / pick",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52239148420/job/161544379443",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-28T06:24:49Z",
-     "started_at": "2026-12-28T06:24:56Z",
-     "runner": "GitHub Actions 1000109011",
-     "outcome": "passed"
-    },
-    {
-     "name": "Kernel checks (aie2-4col)",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52239148420/job/161662593029",
-     "status": "queued",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52463149773/job/162296656266",
+     "status": "in_progress",
      "conclusion": null,
-     "created_at": "2026-12-28T10:25:33Z",
-     "started_at": "2026-12-28T10:25:33Z",
-     "runner": ""
-    },
-    {
-     "name": "Kernel checks (aie2p-8col)",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52239148420/job/161662593511",
-     "status": "pending",
-     "conclusion": null,
-     "created_at": "2026-12-28T10:25:33Z",
-     "started_at": "2026-12-28T10:25:33Z",
-     "runner": null
+     "created_at": "2026-12-29T06:17:44Z",
+     "started_at": "2026-12-29T06:17:51Z",
+     "runner": "GitHub Actions 1000109819"
     }
    ]
   },
@@ -1767,6 +1748,18 @@
    "legs": true,
    "why": "the Performance and Placement sections' numbers",
    "runs": [
+    {
+     "id": 52466258443,
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52466258443",
+     "status": "in_progress",
+     "conclusion": null,
+     "created_at": "2026-12-29T06:40:22Z",
+     "run_started_at": "2026-12-29T06:40:22Z",
+     "updated_at": "2026-12-29T06:40:29Z",
+     "head_sha": "159b7f7ad4a03128a2c20337dd77164522077843",
+     "title": "Nightly Component Checks",
+     "attempt": 1
+    },
     {
      "id": 52242406564,
      "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52242406564",
@@ -1898,49 +1891,26 @@
      "head_sha": "159b7f7ad4a03128a2c20337dd77164522077843",
      "title": "Nightly Component Checks",
      "attempt": 1
-    },
-    {
-     "id": 49993585243,
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/49993585243",
-     "status": "pending",
-     "conclusion": null,
-     "created_at": "2026-12-17T06:37:41Z",
-     "run_started_at": "2026-12-17T06:37:41Z",
-     "updated_at": "2026-12-17T10:38:22Z",
-     "head_sha": "159b7f7ad4a03128a2c20337dd77164522077843",
-     "title": "Nightly Component Checks",
-     "attempt": 1
     }
    ],
    "jobs": [
     {
      "name": "SA placer seed sweep (CPU-only)",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52242406564/job/161554684720",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-28T06:48:18Z",
-     "started_at": "2026-12-28T06:48:25Z",
-     "runner": "GitHub Actions 1000109018",
-     "outcome": "passed"
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52466258443/job/162306882019",
+     "status": "in_progress",
+     "conclusion": null,
+     "created_at": "2026-12-29T06:40:22Z",
+     "started_at": "2026-12-29T06:40:29Z",
+     "runner": "GitHub Actions 1000109833"
     },
     {
      "name": "runners / pick",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52242406564/job/161554685157",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-28T06:48:18Z",
-     "started_at": "2026-12-28T06:48:24Z",
-     "runner": "GitHub Actions 1000109019",
-     "outcome": "passed"
-    },
-    {
-     "name": "Design checks on hardware (mobilenet, llama, yolo26n; npu2)",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52242406564/job/161675043454",
-     "status": "pending",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52466258443/job/162306882680",
+     "status": "in_progress",
      "conclusion": null,
-     "created_at": "2026-12-28T10:49:15Z",
-     "started_at": "2026-12-28T10:49:15Z",
-     "runner": null
+     "created_at": "2026-12-29T06:40:22Z",
+     "started_at": "2026-12-29T06:40:28Z",
+     "runner": "GitHub Actions 1000109834"
     }
    ]
   },
@@ -1951,6 +1921,18 @@
    "legs": true,
    "why": "the buffer allocator and the packet router against their models at many times check-aie's scale; the Routing and Placement sections' numbers",
    "runs": [
+    {
+     "id": 52441013399,
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52441013399",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-29T03:26:58Z",
+     "run_started_at": "2026-12-29T03:26:58Z",
+     "updated_at": "2026-12-29T03:50:41Z",
+     "head_sha": "159b7f7ad4a03128a2c20337dd77164522077843",
+     "title": "Model-based tests",
+     "attempt": 1
+    },
     {
      "id": 52216269362,
      "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52216269362",
@@ -2082,139 +2064,127 @@
      "head_sha": "159b7f7ad4a03128a2c20337dd77164522077843",
      "title": "Model-based tests",
      "attempt": 1
-    },
-    {
-     "id": 49966434505,
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/49966434505",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-17T03:17:56Z",
-     "run_started_at": "2026-12-17T03:17:56Z",
-     "updated_at": "2026-12-17T03:35:58Z",
-     "head_sha": "159b7f7ad4a03128a2c20337dd77164522077843",
-     "title": "Model-based tests",
-     "attempt": 1
     }
    ],
    "jobs": [
     {
      "name": "Build, allocator and router lit tests",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52216269362/job/161471472899",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52441013399/job/162223798053",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-28T03:21:38Z",
-     "started_at": "2026-12-28T03:21:45Z",
-     "runner": "GitHub Actions 1000108834",
+     "created_at": "2026-12-29T03:26:58Z",
+     "started_at": "2026-12-29T03:27:05Z",
+     "runner": "GitHub Actions 1000109702",
      "outcome": "passed"
     },
     {
-     "name": "Router hops-on, npu2",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52216269362/job/161475650430",
+     "name": "Router hops-on, npu1",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52441013399/job/162228791610",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-28T03:32:13Z",
-     "started_at": "2026-12-28T03:32:19Z",
-     "runner": "GitHub Actions 1000108849",
-     "outcome": "passed"
-    },
-    {
-     "name": "Router properties, npu1",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52216269362/job/161475650431",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-28T03:32:13Z",
-     "started_at": "2026-12-28T03:32:20Z",
-     "runner": "GitHub Actions 1000108852",
-     "outcome": "passed"
-    },
-    {
-     "name": "Router hops-on, xcvc1902",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52216269362/job/161475650463",
-     "status": "completed",
-     "conclusion": "failure",
-     "created_at": "2026-12-28T03:32:13Z",
-     "started_at": "2026-12-28T03:32:19Z",
-     "runner": "GitHub Actions 1000108855",
-     "outcome": "failed"
-    },
-    {
-     "name": "Router properties, xcvc1902",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52216269362/job/161475650471",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-28T03:32:13Z",
-     "started_at": "2026-12-28T03:32:19Z",
-     "runner": "GitHub Actions 1000108854",
-     "outcome": "passed"
-    },
-    {
-     "name": "Router hops-off, npu1",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52216269362/job/161475650472",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-28T03:32:13Z",
-     "started_at": "2026-12-28T03:32:19Z",
-     "runner": "GitHub Actions 1000108853",
+     "created_at": "2026-12-29T03:38:22Z",
+     "started_at": "2026-12-29T03:38:29Z",
+     "runner": "GitHub Actions 1000109722",
      "outcome": "passed"
     },
     {
      "name": "Router properties, npu2",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52216269362/job/161475650480",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52441013399/job/162228791622",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-28T03:32:13Z",
-     "started_at": "2026-12-28T03:32:19Z",
-     "runner": "GitHub Actions 1000108850",
+     "created_at": "2026-12-29T03:38:22Z",
+     "started_at": "2026-12-29T03:38:28Z",
+     "runner": "GitHub Actions 1000109729",
+     "outcome": "passed"
+    },
+    {
+     "name": "Router hops-off, npu1",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52441013399/job/162228791655",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-29T03:38:22Z",
+     "started_at": "2026-12-29T03:38:28Z",
+     "runner": "GitHub Actions 1000109727",
+     "outcome": "passed"
+    },
+    {
+     "name": "Router properties, xcvc1902",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52441013399/job/162228791665",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-29T03:38:22Z",
+     "started_at": "2026-12-29T03:38:27Z",
+     "runner": "GitHub Actions 1000109724",
+     "outcome": "passed"
+    },
+    {
+     "name": "Router hops-on, xcvc1902",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52441013399/job/162228791686",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-29T03:38:22Z",
+     "started_at": "2026-12-29T03:38:29Z",
+     "runner": "GitHub Actions 1000109728",
+     "outcome": "passed"
+    },
+    {
+     "name": "Router properties, npu1",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52441013399/job/162228791689",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-29T03:38:22Z",
+     "started_at": "2026-12-29T03:38:29Z",
+     "runner": "GitHub Actions 1000109730",
+     "outcome": "passed"
+    },
+    {
+     "name": "Router hops-on, npu2",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52441013399/job/162228791699",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-29T03:38:22Z",
+     "started_at": "2026-12-29T03:38:44Z",
+     "runner": "GitHub Actions 1000109725",
      "outcome": "passed"
     },
     {
      "name": "Router hops-off, npu2",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52216269362/job/161475650524",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52441013399/job/162228791712",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-28T03:32:13Z",
-     "started_at": "2026-12-28T03:32:19Z",
-     "runner": "GitHub Actions 1000108856",
+     "created_at": "2026-12-29T03:38:22Z",
+     "started_at": "2026-12-29T03:38:29Z",
+     "runner": "GitHub Actions 1000109726",
      "outcome": "passed"
     },
     {
      "name": "Router hops-off, xcvc1902",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52216269362/job/161475650548",
-     "status": "completed",
-     "conclusion": "failure",
-     "created_at": "2026-12-28T03:32:13Z",
-     "started_at": "2026-12-28T03:32:19Z",
-     "runner": "GitHub Actions 1000108851",
-     "outcome": "failed"
-    },
-    {
-     "name": "Router hops-on, npu1",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52216269362/job/161475650767",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52441013399/job/162228791750",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-28T03:32:13Z",
-     "started_at": "2026-12-28T03:32:20Z",
-     "runner": "GitHub Actions 1000108857",
+     "created_at": "2026-12-29T03:38:22Z",
+     "started_at": "2026-12-29T03:38:29Z",
+     "runner": "GitHub Actions 1000109723",
      "outcome": "passed"
     },
     {
      "name": "Collect results",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52216269362/job/161480433913",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52441013399/job/162233594616",
      "status": "completed",
-     "conclusion": "failure",
-     "created_at": "2026-12-28T03:44:27Z",
-     "started_at": "2026-12-28T03:44:34Z",
-     "runner": "GitHub Actions 1000108863",
-     "outcome": "failed"
+     "conclusion": "success",
+     "created_at": "2026-12-29T03:49:42Z",
+     "started_at": "2026-12-29T03:49:48Z",
+     "runner": "GitHub Actions 1000109731",
+     "outcome": "passed"
     },
     {
      "name": "publish",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52216269362/job/161480565331",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52441013399/job/162233708911",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-28T03:44:49Z",
-     "started_at": "2026-12-28T03:44:54Z",
-     "runner": "GitHub Actions 1000108864",
+     "created_at": "2026-12-29T03:49:59Z",
+     "started_at": "2026-12-29T03:50:16Z",
+     "runner": "GitHub Actions 1000109732",
      "outcome": "passed"
     }
    ]
@@ -2226,6 +2196,18 @@
    "legs": true,
    "why": "refreshes the latest-wheels releases users install from",
    "runs": [
+    {
+     "id": 52447357604,
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52447357604",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-12-29T04:16:05Z",
+     "run_started_at": "2026-12-29T04:16:05Z",
+     "updated_at": "2026-12-29T04:22:59Z",
+     "head_sha": "159b7f7ad4a03128a2c20337dd77164522077843",
+     "title": "Publish Ryzen AI wheels",
+     "attempt": 1
+    },
     {
      "id": 52221810497,
      "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52221810497",
@@ -2357,208 +2339,196 @@
      "head_sha": "159b7f7ad4a03128a2c20337dd77164522077843",
      "title": "Publish Ryzen AI wheels",
      "attempt": 1
-    },
-    {
-     "id": 49972991365,
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/49972991365",
-     "status": "completed",
-     "conclusion": "failure",
-     "created_at": "2026-12-17T04:06:27Z",
-     "run_started_at": "2026-12-17T04:06:27Z",
-     "updated_at": "2026-12-17T04:13:18Z",
-     "head_sha": "159b7f7ad4a03128a2c20337dd77164522077843",
-     "title": "Publish Ryzen AI wheels",
-     "attempt": 1
     }
    ],
    "jobs": [
     {
-     "name": "Build Linux wheels / Build and upload mlir_aie wheels (Linux) (3.14, ON)",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52221810497/job/161489259383",
-     "status": "completed",
-     "conclusion": "failure",
-     "created_at": "2026-12-28T04:07:43Z",
-     "started_at": "2026-12-28T04:08:02Z",
-     "runner": "GitHub Actions 1000108890",
-     "outcome": "failed"
-    },
-    {
-     "name": "Build Windows wheels / Build and upload mlir_aie wheels (Windows) (3.13, OFF)",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52221810497/job/161489259627",
-     "status": "completed",
-     "conclusion": "failure",
-     "created_at": "2026-12-28T04:07:43Z",
-     "started_at": "2026-12-28T04:07:45Z",
-     "runner": "GitHub Actions 1000108892",
-     "outcome": "failed"
-    },
-    {
-     "name": "Build Linux wheels / Build and upload mlir_aie wheels (Linux) (3.12, OFF)",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52221810497/job/161489259628",
-     "status": "completed",
-     "conclusion": "failure",
-     "created_at": "2026-12-28T04:07:43Z",
-     "started_at": "2026-12-28T04:07:48Z",
-     "runner": "GitHub Actions 1000108891",
-     "outcome": "failed"
-    },
-    {
-     "name": "Build Windows wheels / Build and upload mlir_aie wheels (Windows) (3.11, OFF)",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52221810497/job/161489259652",
-     "status": "completed",
-     "conclusion": "failure",
-     "created_at": "2026-12-28T04:07:43Z",
-     "started_at": "2026-12-28T04:07:45Z",
-     "runner": "GitHub Actions 1000108893",
-     "outcome": "failed"
-    },
-    {
      "name": "Build Linux wheels / Build and upload mlir_aie wheel (Linux 3.12 RTTI ON)",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52221810497/job/161489259654",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52447357604/job/162244753765",
      "status": "completed",
      "conclusion": "failure",
-     "created_at": "2026-12-28T04:07:43Z",
-     "started_at": "2026-12-28T04:07:49Z",
-     "runner": "GitHub Actions 1000108897",
-     "outcome": "failed"
-    },
-    {
-     "name": "Build Linux wheels / Build and upload mlir_aie wheels (Linux) (3.14, OFF)",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52221810497/job/161489259656",
-     "status": "completed",
-     "conclusion": "failure",
-     "created_at": "2026-12-28T04:07:43Z",
-     "started_at": "2026-12-28T04:07:57Z",
-     "runner": "GitHub Actions 1000108898",
-     "outcome": "failed"
-    },
-    {
-     "name": "Build Windows wheels / Build and upload mlir_aie wheel (Windows 3.13 RTTI ON)",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52221810497/job/161489259658",
-     "status": "completed",
-     "conclusion": "failure",
-     "created_at": "2026-12-28T04:07:43Z",
-     "started_at": "2026-12-28T04:07:45Z",
-     "runner": "GitHub Actions 1000108900",
-     "outcome": "failed"
-    },
-    {
-     "name": "Build Linux wheels / Build and upload mlir_aie wheels (Linux) (3.11, OFF)",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52221810497/job/161489259664",
-     "status": "completed",
-     "conclusion": "failure",
-     "created_at": "2026-12-28T04:07:43Z",
-     "started_at": "2026-12-28T04:07:49Z",
-     "runner": "GitHub Actions 1000108899",
+     "created_at": "2026-12-29T04:16:05Z",
+     "started_at": "2026-12-29T04:16:12Z",
+     "runner": "GitHub Actions 1000109754",
      "outcome": "failed"
     },
     {
      "name": "Build Windows wheels / Build and upload mlir_aie wheels (Windows) (3.11, ON)",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52221810497/job/161489259705",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52447357604/job/162244754022",
      "status": "completed",
      "conclusion": "failure",
-     "created_at": "2026-12-28T04:07:43Z",
-     "started_at": "2026-12-28T04:07:45Z",
-     "runner": "GitHub Actions 1000108895",
+     "created_at": "2026-12-29T04:16:05Z",
+     "started_at": "2026-12-29T04:16:07Z",
+     "runner": "GitHub Actions 1000109756",
      "outcome": "failed"
     },
     {
-     "name": "Build Windows wheels / Build and upload mlir_aie wheels (Windows) (3.14, ON)",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52221810497/job/161489259707",
+     "name": "Build Windows wheels / Build and upload mlir_aie wheels (Windows) (3.13, OFF)",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52447357604/job/162244754032",
      "status": "completed",
      "conclusion": "failure",
-     "created_at": "2026-12-28T04:07:43Z",
-     "started_at": "2026-12-28T04:07:45Z",
-     "runner": "GitHub Actions 1000108896",
+     "created_at": "2026-12-29T04:16:05Z",
+     "started_at": "2026-12-29T04:16:08Z",
+     "runner": "GitHub Actions 1000109755",
+     "outcome": "failed"
+    },
+    {
+     "name": "Build Linux wheels / Build and upload mlir_aie wheels (Linux) (3.11, OFF)",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52447357604/job/162244754038",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-12-29T04:16:05Z",
+     "started_at": "2026-12-29T04:16:12Z",
+     "runner": "GitHub Actions 1000109759",
      "outcome": "failed"
     },
     {
      "name": "Build Linux wheels / Build and upload mlir_aie wheels (Linux) (3.13, ON)",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52221810497/job/161489259746",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52447357604/job/162244754042",
      "status": "completed",
      "conclusion": "failure",
-     "created_at": "2026-12-28T04:07:43Z",
-     "started_at": "2026-12-28T04:07:48Z",
-     "runner": "GitHub Actions 1000108901",
+     "created_at": "2026-12-29T04:16:05Z",
+     "started_at": "2026-12-29T04:16:13Z",
+     "runner": "GitHub Actions 1000109758",
      "outcome": "failed"
     },
     {
-     "name": "Build Windows wheels / Build and upload mlir_aie wheels (Windows) (3.12, ON)",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52221810497/job/161489259775",
+     "name": "Build Windows wheels / Build and upload mlir_aie wheel (Windows 3.13 RTTI ON)",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52447357604/job/162244754051",
      "status": "completed",
      "conclusion": "failure",
-     "created_at": "2026-12-28T04:07:43Z",
-     "started_at": "2026-12-28T04:07:45Z",
-     "runner": "GitHub Actions 1000108894",
-     "outcome": "failed"
-    },
-    {
-     "name": "Build Windows wheels / Build and upload mlir_aie wheels (Windows) (3.12, OFF)",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52221810497/job/161489259793",
-     "status": "completed",
-     "conclusion": "failure",
-     "created_at": "2026-12-28T04:07:43Z",
-     "started_at": "2026-12-28T04:07:45Z",
-     "runner": "GitHub Actions 1000108904",
-     "outcome": "failed"
-    },
-    {
-     "name": "Build Windows wheels / Build and upload mlir_aie wheels (Windows) (3.14, OFF)",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52221810497/job/161489259898",
-     "status": "completed",
-     "conclusion": "failure",
-     "created_at": "2026-12-28T04:07:43Z",
-     "started_at": "2026-12-28T04:07:45Z",
-     "runner": "GitHub Actions 1000108903",
-     "outcome": "failed"
-    },
-    {
-     "name": "Build Linux wheels / Build and upload mlir_aie wheels (Linux) (3.13, OFF)",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52221810497/job/161489259954",
-     "status": "completed",
-     "conclusion": "failure",
-     "created_at": "2026-12-28T04:07:43Z",
-     "started_at": "2026-12-28T04:07:53Z",
-     "runner": "GitHub Actions 1000108902",
+     "created_at": "2026-12-29T04:16:05Z",
+     "started_at": "2026-12-29T04:16:08Z",
+     "runner": "GitHub Actions 1000109760",
      "outcome": "failed"
     },
     {
      "name": "Build Linux wheels / Build and upload mlir_aie wheels (Linux) (3.11, ON)",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52221810497/job/161489259971",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52447357604/job/162244754057",
      "status": "completed",
      "conclusion": "failure",
-     "created_at": "2026-12-28T04:07:43Z",
-     "started_at": "2026-12-28T04:07:50Z",
-     "runner": "GitHub Actions 1000108905",
+     "created_at": "2026-12-29T04:16:05Z",
+     "started_at": "2026-12-29T04:16:12Z",
+     "runner": "GitHub Actions 1000109757",
      "outcome": "failed"
     },
     {
-     "name": "Build Windows wheels / Smoke-Test Wheel on Ryzen AI (Windows)",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52221810497/job/161491177393",
+     "name": "Build Windows wheels / Build and upload mlir_aie wheels (Windows) (3.14, OFF)",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52447357604/job/162244754067",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-12-29T04:16:05Z",
+     "started_at": "2026-12-29T04:16:07Z",
+     "runner": "GitHub Actions 1000109762",
+     "outcome": "failed"
+    },
+    {
+     "name": "Build Linux wheels / Build and upload mlir_aie wheels (Linux) (3.14, OFF)",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52447357604/job/162244754107",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-12-29T04:16:05Z",
+     "started_at": "2026-12-29T04:16:16Z",
+     "runner": "GitHub Actions 1000109765",
+     "outcome": "failed"
+    },
+    {
+     "name": "Build Linux wheels / Build and upload mlir_aie wheels (Linux) (3.13, OFF)",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52447357604/job/162244754110",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-12-29T04:16:05Z",
+     "started_at": "2026-12-29T04:16:11Z",
+     "runner": "GitHub Actions 1000109763",
+     "outcome": "failed"
+    },
+    {
+     "name": "Build Windows wheels / Build and upload mlir_aie wheels (Windows) (3.12, OFF)",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52447357604/job/162244754155",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-12-29T04:16:05Z",
+     "started_at": "2026-12-29T04:16:07Z",
+     "runner": "GitHub Actions 1000109761",
+     "outcome": "failed"
+    },
+    {
+     "name": "Build Linux wheels / Build and upload mlir_aie wheels (Linux) (3.12, OFF)",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52447357604/job/162244754170",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-12-29T04:16:05Z",
+     "started_at": "2026-12-29T04:16:12Z",
+     "runner": "GitHub Actions 1000109764",
+     "outcome": "failed"
+    },
+    {
+     "name": "Build Windows wheels / Build and upload mlir_aie wheels (Windows) (3.12, ON)",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52447357604/job/162244754172",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-12-29T04:16:05Z",
+     "started_at": "2026-12-29T04:16:07Z",
+     "runner": "GitHub Actions 1000109767",
+     "outcome": "failed"
+    },
+    {
+     "name": "Build Linux wheels / Build and upload mlir_aie wheels (Linux) (3.14, ON)",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52447357604/job/162244754221",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-12-29T04:16:05Z",
+     "started_at": "2026-12-29T04:16:11Z",
+     "runner": "GitHub Actions 1000109766",
+     "outcome": "failed"
+    },
+    {
+     "name": "Build Windows wheels / Build and upload mlir_aie wheels (Windows) (3.14, ON)",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52447357604/job/162244754302",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-12-29T04:16:05Z",
+     "started_at": "2026-12-29T04:16:08Z",
+     "runner": "GitHub Actions 1000109769",
+     "outcome": "failed"
+    },
+    {
+     "name": "Build Windows wheels / Build and upload mlir_aie wheels (Windows) (3.11, OFF)",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52447357604/job/162244754403",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-12-29T04:16:05Z",
+     "started_at": "2026-12-29T04:16:07Z",
+     "runner": "GitHub Actions 1000109768",
+     "outcome": "failed"
+    },
+    {
+     "name": "Build Linux wheels / Smoke-Test Wheel on Ryzen AI",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52447357604/job/162245481364",
      "status": "completed",
      "conclusion": "skipped",
-     "created_at": "2026-12-28T04:12:30Z",
-     "started_at": "2026-12-28T04:12:30Z",
+     "created_at": "2026-12-29T04:17:49Z",
+     "started_at": "2026-12-29T04:17:49Z",
      "runner": null,
      "outcome": "passed"
     },
     {
-     "name": "Build Linux wheels / Smoke-Test Wheel on Ryzen AI",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52221810497/job/161491270742",
+     "name": "Build Windows wheels / Smoke-Test Wheel on Ryzen AI (Windows)",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52447357604/job/162247674950",
      "status": "completed",
      "conclusion": "skipped",
-     "created_at": "2026-12-28T04:12:44Z",
-     "started_at": "2026-12-28T04:12:44Z",
+     "created_at": "2026-12-29T04:22:58Z",
+     "started_at": "2026-12-29T04:22:58Z",
      "runner": null,
      "outcome": "passed"
     },
     {
      "name": "Publish wheels",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52221810497/job/161491910554",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52447357604/job/162247676754",
      "status": "completed",
      "conclusion": "skipped",
-     "created_at": "2026-12-28T04:14:20Z",
-     "started_at": "2026-12-28T04:14:20Z",
+     "created_at": "2026-12-29T04:22:59Z",
+     "started_at": "2026-12-29T04:22:59Z",
      "runner": null,
      "outcome": "passed"
     }
@@ -2570,6 +2540,18 @@
    "every": 4,
    "why": "early warning that upstream LLVM broke the build",
    "runs": [
+    {
+     "id": 52446067630,
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52446067630",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-29T04:06:00Z",
+     "run_started_at": "2026-12-29T04:06:00Z",
+     "updated_at": "2026-12-29T05:37:51Z",
+     "head_sha": "159b7f7ad4a03128a2c20337dd77164522077843",
+     "title": "MLIR Distro",
+     "attempt": 1
+    },
     {
      "id": 52413454273,
      "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52413454273",
@@ -2701,18 +2683,6 @@
      "head_sha": "159b7f7ad4a03128a2c20337dd77164522077843",
      "title": "MLIR Distro",
      "attempt": 1
-    },
-    {
-     "id": 52054009336,
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52054009336",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-27T04:01:06Z",
-     "run_started_at": "2026-12-27T04:01:06Z",
-     "updated_at": "2026-12-27T04:34:34Z",
-     "head_sha": "159b7f7ad4a03128a2c20337dd77164522077843",
-     "title": "MLIR Distro",
-     "attempt": 1
     }
    ],
    "jobs": null
@@ -2723,6 +2693,18 @@
    "every": 24,
    "why": "keeps dev-wheels under 1,000 assets; when it stops, PR wheel uploads fail",
    "runs": [
+    {
+     "id": 52449379570,
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52449379570",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-12-29T04:31:47Z",
+     "run_started_at": "2026-12-29T04:31:47Z",
+     "updated_at": "2026-12-29T04:32:00Z",
+     "head_sha": "159b7f7ad4a03128a2c20337dd77164522077843",
+     "title": "Prune release assets",
+     "attempt": 1
+    },
     {
      "id": 52224012075,
      "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52224012075",
@@ -2851,18 +2833,6 @@
      "created_at": "2026-12-18T04:22:04Z",
      "run_started_at": "2026-12-18T04:22:04Z",
      "updated_at": "2026-12-18T04:22:15Z",
-     "head_sha": "159b7f7ad4a03128a2c20337dd77164522077843",
-     "title": "Prune release assets",
-     "attempt": 1
-    },
-    {
-     "id": 49975117114,
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/49975117114",
-     "status": "completed",
-     "conclusion": "failure",
-     "created_at": "2026-12-17T04:22:09Z",
-     "run_started_at": "2026-12-17T04:22:09Z",
-     "updated_at": "2026-12-17T04:22:16Z",
      "head_sha": "159b7f7ad4a03128a2c20337dd77164522077843",
      "title": "Prune release assets",
      "attempt": 1
@@ -3031,6 +3001,18 @@
    "why": "coverage, check-aie under ASan, UBSan and TSan, CodeQL C++ and clang-tidy over every file: the Code health section's numbers",
    "runs": [
     {
+     "id": 52434639314,
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52434639314",
+     "status": "completed",
+     "conclusion": "failure",
+     "created_at": "2026-12-29T02:38:30Z",
+     "run_started_at": "2026-12-29T02:38:30Z",
+     "updated_at": "2026-12-29T03:58:06Z",
+     "head_sha": "159b7f7ad4a03128a2c20337dd77164522077843",
+     "title": "Code health",
+     "attempt": 1
+    },
+    {
      "id": 52209531217,
      "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52209531217",
      "status": "completed",
@@ -3161,69 +3143,57 @@
      "head_sha": "159b7f7ad4a03128a2c20337dd77164522077843",
      "title": "Code health",
      "attempt": 1
-    },
-    {
-     "id": 49959021783,
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/49959021783",
-     "status": "completed",
-     "conclusion": "failure",
-     "created_at": "2026-12-17T02:24:33Z",
-     "run_started_at": "2026-12-17T02:24:33Z",
-     "updated_at": "2026-12-17T04:22:05Z",
-     "head_sha": "159b7f7ad4a03128a2c20337dd77164522077843",
-     "title": "Code health",
-     "attempt": 1
     }
    ],
    "jobs": [
     {
-     "name": "check-aie under ASan and UBSan",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52209531217/job/161449922930",
+     "name": "check-aie under TSan",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52434639314/job/162202517645",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-28T02:26:50Z",
-     "started_at": "2026-12-28T02:26:56Z",
-     "runner": "GitHub Actions 1000108793",
+     "created_at": "2026-12-29T02:38:31Z",
+     "started_at": "2026-12-29T02:38:37Z",
+     "runner": "GitHub Actions 1000109686",
      "outcome": "passed"
     },
     {
      "name": "clang-tidy, every file",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52209531217/job/161449923211",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52434639314/job/162202517920",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-28T02:26:50Z",
-     "started_at": "2026-12-28T02:26:56Z",
-     "runner": "GitHub Actions 1000108794",
+     "created_at": "2026-12-29T02:38:31Z",
+     "started_at": "2026-12-29T02:38:37Z",
+     "runner": "GitHub Actions 1000109689",
+     "outcome": "passed"
+    },
+    {
+     "name": "check-aie under ASan and UBSan",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52434639314/job/162202517965",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-29T02:38:31Z",
+     "started_at": "2026-12-29T02:38:36Z",
+     "runner": "GitHub Actions 1000109687",
      "outcome": "passed"
     },
     {
      "name": "coverage / C/C++ test code coverage",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52209531217/job/161449923213",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52434639314/job/162202517983",
      "status": "completed",
      "conclusion": "failure",
-     "created_at": "2026-12-28T02:26:50Z",
-     "started_at": "2026-12-28T02:27:07Z",
-     "runner": "GitHub Actions 1000108795",
+     "created_at": "2026-12-29T02:38:31Z",
+     "started_at": "2026-12-29T02:38:48Z",
+     "runner": "GitHub Actions 1000109688",
      "outcome": "failed"
     },
     {
-     "name": "check-aie under TSan",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52209531217/job/161449923337",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-28T02:26:50Z",
-     "started_at": "2026-12-28T02:27:03Z",
-     "runner": "GitHub Actions 1000108796",
-     "outcome": "passed"
-    },
-    {
      "name": "publish",
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52209531217/job/161479916944",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52434639314/job/162236961739",
      "status": "completed",
      "conclusion": "success",
-     "created_at": "2026-12-28T03:43:05Z",
-     "started_at": "2026-12-28T03:43:11Z",
-     "runner": "GitHub Actions 1000108862",
+     "created_at": "2026-12-29T03:57:44Z",
+     "started_at": "2026-12-29T03:57:50Z",
+     "runner": "GitHub Actions 1000109733",
      "outcome": "passed"
     }
    ]
