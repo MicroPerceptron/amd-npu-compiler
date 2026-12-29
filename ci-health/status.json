@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-29T06:50:59+00:00",
+ "generated_at": "2026-12-29T12:50:06+00:00",
  "repo": "MicroPerceptron/amd-npu-compiler",
  "window_days": 14,
  "critical": [
@@ -1587,11 +1587,11 @@
     {
      "id": 52463149773,
      "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52463149773",
-     "status": "in_progress",
+     "status": "pending",
      "conclusion": null,
      "created_at": "2026-12-29T06:17:44Z",
      "run_started_at": "2026-12-29T06:17:44Z",
-     "updated_at": "2026-12-29T06:17:51Z",
+     "updated_at": "2026-12-29T10:18:01Z",
      "head_sha": "159b7f7ad4a03128a2c20337dd77164522077843",
      "title": "Nightly Kernel Checks on Ryzen AI",
      "attempt": 1
@@ -1733,11 +1733,30 @@
     {
      "name": "runners / pick",
      "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52463149773/job/162296656266",
-     "status": "in_progress",
-     "conclusion": null,
+     "status": "completed",
+     "conclusion": "success",
      "created_at": "2026-12-29T06:17:44Z",
      "started_at": "2026-12-29T06:17:51Z",
-     "runner": "GitHub Actions 1000109819"
+     "runner": "GitHub Actions 1000109819",
+     "outcome": "passed"
+    },
+    {
+     "name": "Kernel checks (aie2-4col)",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52463149773/job/162417164729",
+     "status": "queued",
+     "conclusion": null,
+     "created_at": "2026-12-29T10:18:01Z",
+     "started_at": "2026-12-29T10:18:01Z",
+     "runner": ""
+    },
+    {
+     "name": "Kernel checks (aie2p-8col)",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52463149773/job/162417165210",
+     "status": "pending",
+     "conclusion": null,
+     "created_at": "2026-12-29T10:18:01Z",
+     "started_at": "2026-12-29T10:18:01Z",
+     "runner": null
     }
    ]
   },
@@ -1751,11 +1770,11 @@
     {
      "id": 52466258443,
      "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52466258443",
-     "status": "in_progress",
+     "status": "pending",
      "conclusion": null,
      "created_at": "2026-12-29T06:40:22Z",
      "run_started_at": "2026-12-29T06:40:22Z",
-     "updated_at": "2026-12-29T06:40:29Z",
+     "updated_at": "2026-12-29T10:41:04Z",
      "head_sha": "159b7f7ad4a03128a2c20337dd77164522077843",
      "title": "Nightly Component Checks",
      "attempt": 1
@@ -1897,20 +1916,31 @@
     {
      "name": "SA placer seed sweep (CPU-only)",
      "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52466258443/job/162306882019",
-     "status": "in_progress",
-     "conclusion": null,
+     "status": "completed",
+     "conclusion": "success",
      "created_at": "2026-12-29T06:40:22Z",
      "started_at": "2026-12-29T06:40:29Z",
-     "runner": "GitHub Actions 1000109833"
+     "runner": "GitHub Actions 1000109833",
+     "outcome": "passed"
     },
     {
      "name": "runners / pick",
      "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52466258443/job/162306882680",
-     "status": "in_progress",
-     "conclusion": null,
+     "status": "completed",
+     "conclusion": "success",
      "created_at": "2026-12-29T06:40:22Z",
      "started_at": "2026-12-29T06:40:28Z",
-     "runner": "GitHub Actions 1000109834"
+     "runner": "GitHub Actions 1000109834",
+     "outcome": "passed"
+    },
+    {
+     "name": "Design checks on hardware (mobilenet, llama, yolo26n; npu2)",
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52466258443/job/162429943856",
+     "status": "pending",
+     "conclusion": null,
+     "created_at": "2026-12-29T10:41:04Z",
+     "started_at": "2026-12-29T10:41:04Z",
+     "runner": null
     }
    ]
   },
@@ -2541,6 +2571,30 @@
    "why": "early warning that upstream LLVM broke the build",
    "runs": [
     {
+     "id": 52516112257,
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52516112257",
+     "status": "in_progress",
+     "conclusion": null,
+     "created_at": "2026-12-29T12:01:10Z",
+     "run_started_at": "2026-12-29T12:01:10Z",
+     "updated_at": "2026-12-29T12:01:32Z",
+     "head_sha": "159b7f7ad4a03128a2c20337dd77164522077843",
+     "title": "MLIR Distro",
+     "attempt": 1
+    },
+    {
+     "id": 52477726317,
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52477726317",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-29T08:01:22Z",
+     "run_started_at": "2026-12-29T08:01:22Z",
+     "updated_at": "2026-12-29T08:26:18Z",
+     "head_sha": "159b7f7ad4a03128a2c20337dd77164522077843",
+     "title": "MLIR Distro",
+     "attempt": 1
+    },
+    {
      "id": 52446067630,
      "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52446067630",
      "status": "completed",
@@ -2656,30 +2710,6 @@
      "created_at": "2026-12-27T16:01:04Z",
      "run_started_at": "2026-12-27T16:01:04Z",
      "updated_at": "2026-12-27T18:52:49Z",
-     "head_sha": "159b7f7ad4a03128a2c20337dd77164522077843",
-     "title": "MLIR Distro",
-     "attempt": 1
-    },
-    {
-     "id": 52105345624,
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52105345624",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-27T12:00:58Z",
-     "run_started_at": "2026-12-27T12:00:58Z",
-     "updated_at": "2026-12-27T12:24:32Z",
-     "head_sha": "159b7f7ad4a03128a2c20337dd77164522077843",
-     "title": "MLIR Distro",
-     "attempt": 1
-    },
-    {
-     "id": 52078509073,
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52078509073",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-12-27T08:01:03Z",
-     "run_started_at": "2026-12-27T08:01:03Z",
-     "updated_at": "2026-12-27T08:29:43Z",
      "head_sha": "159b7f7ad4a03128a2c20337dd77164522077843",
      "title": "MLIR Distro",
      "attempt": 1
@@ -3499,6 +3529,18 @@
    "why": "the supply-chain scan, to the Security tab",
    "runs": [
     {
+     "id": 52474119359,
+     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52474119359",
+     "status": "completed",
+     "conclusion": "success",
+     "created_at": "2026-12-29T07:35:50Z",
+     "run_started_at": "2026-12-29T07:35:50Z",
+     "updated_at": "2026-12-29T07:37:04Z",
+     "head_sha": "159b7f7ad4a03128a2c20337dd77164522077843",
+     "title": "Scorecard supply-chain security",
+     "attempt": 1
+    },
+    {
      "id": 51001803020,
      "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/51001803020",
      "status": "completed",
@@ -3627,18 +3669,6 @@
      "run_started_at": "2026-10-13T07:53:55Z",
      "updated_at": "2026-10-13T07:54:41Z",
      "head_sha": "a75319190bdb1ca83703433b2aa8f8f52bc80565",
-     "title": "Scorecard supply-chain security",
-     "attempt": 1
-    },
-    {
-     "id": 37431879586,
-     "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/37431879586",
-     "status": "completed",
-     "conclusion": "success",
-     "created_at": "2026-10-06T07:47:32Z",
-     "run_started_at": "2026-10-06T07:47:32Z",
-     "updated_at": "2026-10-06T07:48:31Z",
-     "head_sha": "c80b88c39cb94939002d4e5e48df76b655e84481",
      "title": "Scorecard supply-chain security",
      "attempt": 1
     }
