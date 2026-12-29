@@ -1,9 +1,9 @@
 {
  "schema": 1,
  "target": "allocator",
- "id": "52216269362",
- "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52216269362",
- "date": "2026-12-28T03:21:38+00:00",
+ "id": "52441013399",
+ "url": "https://github.com/MicroPerceptron/amd-npu-compiler/actions/runs/52441013399",
+ "date": "2026-12-29T03:26:58+00:00",
  "commit": {
   "id": "159b7f7ad4a03128a2c20337dd77164522077843",
   "url": "https://github.com/Xilinx/mlir-aie/commit/159b7f7ad4a03128a2c20337dd77164522077843",
@@ -12,11 +12,11 @@
  },
  "event": "schedule",
  "pmode": null,
- "device": "INTEL(R) XEON(R) PLATINUM 8573C",
+ "device": "AMD EPYC 7763 64-Core Processor",
  "device_raw": null,
  "provenance": {
   "commit": "159b7f7ad4",
-  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C"
+  "cpu": "AMD EPYC 7763 64-Core Processor"
  },
  "sane": true,
  "published": true,
@@ -47,7 +47,7 @@
     "unit": "fraction"
    },
    "wall_s": {
-    "value": 232.4,
+    "value": 236.8,
     "unit": "s"
    }
   }
